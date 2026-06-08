@@ -1,0 +1,6 @@
+# DuckDB is pinned to match the version bundled by the Go driver
+# (github.com/duckdb/duckdb-go/v2, currently DuckDB 1.5.3). Keeping the two in
+# sync guarantees the database file Python writes is readable from Go.
+duckdb==1.5.3
+polars>=1.40
+pyarrow>=16

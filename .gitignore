@@ -1,0 +1,19 @@
+# Generated database (rebuild with: python3 python/build_database.py)
+movies.duckdb
+*.duckdb.wal
+
+# Build output
+/build/
+movieapp
+*.exe
+*.app
+
+# Go
+*.test
+*.out
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
